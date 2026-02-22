@@ -1,0 +1,47 @@
+body {
+  font-family: 'Commissioner', sans-serif;
+}
+
+h1, h2, h3, h5, h6 {
+  font-family: 'Quantico', sans-serif;
+}
+
+
+
+/* Hero Sections */
+  .hero{
+    background: linear-gradient(135deg, #680a0a, #cd0000);
+    color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  }
+  .hero h1, .hero p {
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  }
+
+/* Login and Register Styling */
+  .form-signin {
+      background-color: #ffffff;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  }
+
+  .signin_btn {
+    background-color: #cd0000 !important;
+    border-color: #cd0000 !important;
+    color: #fff !important;
+  }
+
+  .signin_btn:hover {
+    background-color: #701616 !important;
+    border-color: #701616 !important;
+  }
+
+  .signin_link {
+    color: black;
+    text-decoration: none;   /* remove default underline */
+  }
+
+  .signin_link:hover {
+    text-decoration: underline;  /* underline only on hover */
+    text-decoration-color: black; /* make underline black */
+  }
